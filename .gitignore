@@ -1,0 +1,5 @@
+/mpsay
+*.wav
+# Mikropuhe itself (downloaded by `make setup`; not redistributable here)
+/mikropuhe/
+/mikropuhe.tar.gz
